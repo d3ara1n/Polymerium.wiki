@@ -40,8 +40,8 @@ Polymerium 会从当前工作目录开始向上查找 `.trident`。如果你能�
 
 - `profile.json`
 - `import/`
-- `README.md`
-- `CHANGELOG.md`
+- `README`
+- `CHANGELOG`
 - `LICENSE.txt`
 - 图标文件
 
